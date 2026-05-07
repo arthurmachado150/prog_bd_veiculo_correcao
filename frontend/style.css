@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: linear-gradient(to right, rgb(70, 138, 201), rgb(19, 90, 165), rgb(3, 62, 157));
+    font-size: 1.25rem;
+    font-family: 'Segoe UI';
+    color: white;
+    text-align: center;
+}
+nav{
+    padding: 16px 16px;
+}
+nav a{
+    padding: 16px 16px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+a:hover{
+    border-radius: 8px;
+    background-color: rgb(11, 34, 242);
+}
+input,button,select{
+    background-color: black;
+    color: green;
+    font-size: 1.2rem;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    padding: 4px 12px;
+}
+label{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
